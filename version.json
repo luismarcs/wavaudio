@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "url": "https://www.mediafire.com/file/dffc7i0wutrnux2/MAGIS-LITE.apk/file",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "url": "https://github.com/luismarcs/wavaudio/releases/download/v1.2/MAGIS-LITE.apk",
   "aviso": "ACTUALIZAR POR FAVOR...",
-  "obligatoria": false
+  "obligatoria": true
 }
